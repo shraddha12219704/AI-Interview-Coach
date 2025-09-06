@@ -1,0 +1,4 @@
+flask
+streamlit
+python-dotenv
+requests
